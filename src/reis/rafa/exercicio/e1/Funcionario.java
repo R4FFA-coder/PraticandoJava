@@ -18,21 +18,17 @@ public class Funcionario {
         if (salario <= 150) {
             salarioNovo = salario + salario * (double) 25 / 100;
             System.out.println("NOME: " + nome + "/ SALARIO ANTIGO:R$ " + salario + "/ SALARIO COM REAJUSTO:R$ " + salarioNovo);
-            return;
         }
-        if (salario <= 300) {
+        else if (salario <= 300) {
             salarioNovo = salario + salario * (double) 20 / 100;
             System.out.println("NOME: " + nome + "/ SALARIO ANTIGO:R$ " + salario + "/ SALARIO COM REAJUSTO:R$ " + salarioNovo);
-            return;
         }
-        if (salario <= 600) {
+        else if (salario <= 600) {
             salarioNovo = salario + salario * (double) 15 / 100;
             System.out.println("NOME: " + nome + "/ SALARIO ANTIGO:R$ " + salario + "/ SALARIO COM REAJUSTO:R$ " + salarioNovo);
-            return;
         } else {
             salarioNovo = salario + salario * (double) 10 / 100;
             System.out.println("NOME: " + nome + "/ SALARIO ANTIGO:R$ " + salario + "/ SALARIO COM REAJUSTO:R$ " + salarioNovo);
-            return;
         }
     }
 
