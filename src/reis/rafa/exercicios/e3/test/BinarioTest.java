@@ -1,7 +1,3 @@
-// CONCLUIDO Escreva um programa que leia um número inteiro e mostre a sua conversão em binário.
-
-
-import java.awt.*;
 import java.util.Scanner;
 
 public class BinarioTest {

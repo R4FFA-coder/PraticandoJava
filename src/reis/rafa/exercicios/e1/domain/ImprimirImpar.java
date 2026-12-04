@@ -17,8 +17,7 @@ public class ImprimirImpar {
         System.out.println("Primeiro, Digite o primeiro numero da sequencia: (A)");
         try {
             a = teclado.nextInt();
-        }
-        catch (InputMismatchException e) {
+        } catch (InputMismatchException e) {
             System.out.println("Erro: " + e);
             System.out.println("Reinicie o programa e Digite um numero valido sem letra e sem ponto ou virgula");
             return;
@@ -28,14 +27,13 @@ public class ImprimirImpar {
         System.out.println("Agora digite o numero final: (B)");
         try {
             b = teclado.nextInt();
-        }
-        catch (InputMismatchException e) {
+        } catch (InputMismatchException e) {
             System.out.println("Erro: " + e);
             System.out.println("Digite um numero valido");
             return;
         }
 
-        if (b < a){
+        if (b < a) {
             System.out.println("Valor Incorreto, o ultimo numero é menor que o Primeiro. Tente Novamente");
             return;
         }
