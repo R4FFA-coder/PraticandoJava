@@ -1,5 +1,3 @@
-package reis.rafa.exercicios.e1.domain;
-
 import java.util.ArrayList;
 import java.util.InputMismatchException;
 import java.util.Scanner;
