@@ -3,8 +3,8 @@
   <component name="NewModuleRootManager" inherit-compiler-output="true">
     <exclude-output />
     <content url="file://$MODULE_DIR$">
-      <sourceFolder url="file://$MODULE_DIR$/domain" isTestSource="false" packagePrefix="br.edu.uninter.e1" />
-      <sourceFolder url="file://$MODULE_DIR$/test" isTestSource="true" packagePrefix="br.edu.uninter.e1" />
+      <sourceFolder url="file://$MODULE_DIR$/domain" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/test" isTestSource="true" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
